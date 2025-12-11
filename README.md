@@ -1,2 +1,2 @@
-# RP_C-rdenas_Granados_L-zaro_25
+# RP_Cardenas_Granados_Lazaro_25
 Game Project
